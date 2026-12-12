@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore 50 landmark Nepali songs, with listening links, artist biographies and short notes.">
+<title>50 Greatest Nepali Songs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">A listening guide · Nepali music</p>
+    <h1>50 Greatest<br><em>Nepali Songs</em></h1>
+    <p class="intro">A journey through the songs, voices and sounds that have shaped Nepali music — from timeless folk and ghazals to rock, pop and hip-hop.</p>
+    <div class="hero-meta"><span>50 songs</span><span>1965–2025</span><span>Ranked #50 to #1</span></div>
+    <a class="source-link" href="https://kalamweekly.substack.com/p/the-50-greatest-nepali-songs-of-all" target="_blank" rel="noopener">Based on Kalam Weekly's list by Pranaya Rana ↗</a>
+  </div>
+</header>
+<main>
+  <section class="toolbar" aria-label="Song filters">
+    <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search songs or artists…" aria-label="Search songs or artists"></div>
+    <select id="sort" aria-label="Sort songs"><option value="rank">Original ranking</option><option value="title">Song title A–Z</option><option value="artist">Artist A–Z</option><option value="year">Release year</option></select>
+    <p id="count" aria-live="polite">Showing 50 songs</p>
+  </section>
+  <section id="songs" class="song-grid" aria-label="Song collection"></section>
+  <p id="empty" class="empty" hidden>No songs match your search.</p>
+  <footer>
+    <p>Music belongs to its creators. Videos are played through YouTube; this site does not host audio or video.</p>
+    <p>Song notes are concise summaries. Rankings and selection belong to the original article's author.</p>
+    <a href="https://kalamweekly.substack.com/p/the-50-greatest-nepali-songs-of-all" target="_blank" rel="noopener">Read the original article ↗</a>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body></html>
